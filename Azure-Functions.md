@@ -2,4 +2,4 @@ set [FUNCTIONS_WORKER_PROCESS_COUNT](https://docs.microsoft.com/en-us/azure/azur
 
 This simply sets the maximum number of processes that our functions runtime can invoke within a single machine. This results in a non-blocking node.js functions if set to 10 (which is a maximum available value at a time of writing).
 
-[Azure Function behind the scenes](https://www.chroscielski.pl/you-should-know-this-before-using-azure-functions-with-node-js/)
+This information is based on [Azure Function behind the scenes](https://www.chroscielski.pl/you-should-know-this-before-using-azure-functions-with-node-js/)
