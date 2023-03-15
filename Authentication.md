@@ -29,5 +29,7 @@ However some browsers such as Chrome for example remember the auth tokens and se
 
 
 https://stackoverflow.com/questions/34013299/web-api-authentication-basic-vs-bearer
+
 https://stackoverflow.com/questions/64676956/can-anyone-tell-me-the-difference-between-basic-authentication-and-jwt-token
+
 https://stackoverflow.com/questions/32811297/does-it-needs-to-pass-usernamepassword-combination-in-any-request-with-basic-au
