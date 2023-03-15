@@ -27,6 +27,13 @@ However some browsers such as Chrome for example remember the auth tokens and se
 
  Bearer authentication should only be used over HTTPS (SSL).
 
+ **What is JWT (JSON Web Token) Authentication**
+
+  JWT sends a token that representing the user's rights/entitlements to talk to the server. The back end generates a token using a secret that certifies the user's identity, and sends it to the client. The client will send the token back to the server for every subsequent request, so the server knows the request comes from a particular identity. 
+  
+  If someone were to modify the data contained in the JWT, the server would fail to decode it.As the server can trust any JWT that it can decode and verify it is mandatory that HTTPS should be used with JWT
+
+
 
 https://stackoverflow.com/questions/34013299/web-api-authentication-basic-vs-bearer
 
